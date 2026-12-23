@@ -34,9 +34,13 @@ This project focuses on designing an interconnected network for five facilities 
 
 ## Website
 
-The Administration Block hosts the university website:
+The Web Server is hosted in the Administration Block.
 
-**http://www.universitynetwork.com**
+**Web Server IP Address:** `150.0.0.240`
+
+**Access URL:** http://150.0.0.240
+
+**Configured Domain Name:** www.universitynetwork.com
 
 ## How to Run the Project
 
